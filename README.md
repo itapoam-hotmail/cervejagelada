@@ -1,2 +1,2 @@
 # cerveja-gelada
-Para contola e gerenciar processo de fabricação de cerveja artesanal
+Para gerenciar o processo de fabricação de cerveja artesanal
